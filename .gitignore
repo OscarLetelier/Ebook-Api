@@ -1,0 +1,34 @@
+# Exclusiones de Build (Maven)
+# Directorio de build de Maven
+target/
+
+# Archivos JAR, WAR, EAR generados
+*.jar
+*.war
+*.ear
+
+# Exclusiones de Sistema Operativo
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Exclusiones de IDEs
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# ==================================
+# Exclusiones de Java / Spring Boot
+# ==================================
+# Archivos de Log
+*.log
+mvnw
+mvnw.cmd
+
+# Archivos temporales de Spring Boot
+.spring-boot-devtools.properties
